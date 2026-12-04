@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="المستشفى الدولي أكادير - معلومات عن الخدمات الطبية، التخصصات، الطوارئ وطرق التواصل.">
+<title>المستشفى الدولي أكادير | AKDITAL</title>
+<style>
+:root{--blue:#087fc3;--blue2:#075d94;--orange:#e99a55;--ink:#183247;--muted:#657887;--bg:#f5f9fc;--white:#fff;--line:#e3edf3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.8}
+a{text-decoration:none;color:inherit}.container{width:min(1160px,92%);margin:auto}
+.topbar{background:#075d94;color:#fff;font-size:13px;padding:8px 0}.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;color:var(--blue2);font-size:20px}
+.logo{width:42px;height:42px;border-radius:50%;border:3px solid var(--blue);display:grid;place-items:center;color:var(--blue);font-size:20px;font-weight:bold}
+nav{display:flex;align-items:center;gap:23px;font-size:14px;color:#334e60}nav a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:9px;padding:12px 20px;background:var(--blue);color:#fff;font-weight:bold;cursor:pointer;transition:.2s}
+.btn:hover{background:var(--blue2);transform:translateY(-1px)}.btn.orange{background:var(--orange);color:#253746}.btn.outline{background:transparent;border:1px solid #ffffffa8;color:white}
+.menu{display:none;background:none;border:0;font-size:25px;color:var(--blue)}
+.hero{position:relative;min-height:590px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(7,35,56,.78),rgba(7,35,56,.18)),url('assets/hospital-front-day.png') center/cover}
+.hero-content{max-width:650px;padding:90px 0}.eyebrow{display:inline-block;background:#ffffff20;border:1px solid #ffffff70;border-radius:30px;padding:5px 14px;font-size:13px}
+.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.25;margin:20px 0 14px}.hero p{font-size:18px;color:#f1f7fa;max-width:580px;margin:0 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.quick{margin-top:-38px;position:relative;z-index:2}.quick-grid{display:grid;grid-template-columns:repeat(3,1fr);background:white;box-shadow:0 12px 35px #163d5517;border-radius:15px;overflow:hidden}
+.quick-card{padding:22px 25px;display:flex;gap:14px;align-items:center;border-left:1px solid var(--line)}.quick-card:last-child{border:0}.quick-icon{width:48px;height:48px;flex:none;border-radius:13px;background:#e8f5fc;color:var(--blue);display:grid;place-items:center;font-size:23px}.quick-card strong{display:block}.quick-card small{color:var(--muted)}
+section{padding:82px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 38px}.section-head .tag{color:var(--blue);font-weight:bold;font-size:13px}.section-head h2{font-size:34px;margin:7px 0;color:var(--ink)}.section-head p{margin:0;color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.about-img{position:relative}.about-img img{width:100%;height:420px;object-fit:cover;border-radius:18px}.about-note{position:absolute;bottom:20px;right:-18px;background:#fff;padding:16px 20px;border-radius:12px;box-shadow:0 10px 30px #163d5520;font-weight:bold;color:var(--blue2)}
+.about-copy h2{font-size:34px;line-height:1.35;margin:8px 0 18px}.about-copy p{color:var(--muted)}.checklist{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}.checklist span:before{content:'✓';color:var(--blue);font-weight:bold;margin-left:8px}
+.services{background:var(--bg)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:#fff;border:1px solid var(--line);padding:25px;border-radius:14px;transition:.2s}.service:hover{transform:translateY(-4px);box-shadow:0 12px 28px #163d5510}.service .ico{font-size:27px;color:var(--blue);background:#e9f6fc;width:52px;height:52px;border-radius:13px;display:grid;place-items:center}.service h3{margin:13px 0 5px;font-size:18px}.service p{margin:0;color:var(--muted);font-size:14px}
+.emergency{background:linear-gradient(110deg,#075d94,#0789c9);color:#fff;padding:45px 0}.emergency .container{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}.emergency h2{margin:0;font-size:28px}.emergency p{margin:5px 0 0;color:#e5f5ff}.emergency .phone{font-size:27px;font-weight:bold;direction:ltr}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:170px;gap:12px}.gallery-grid img{width:100%;height:100%;object-fit:cover;border-radius:12px}.gallery-grid img:first-child{grid-column:span 2;grid-row:span 2}.gallery-grid img:nth-child(6){grid-column:span 2}
+.contact{background:var(--bg)}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:25px}.contact-box,.form-box{background:#fff;border:1px solid var(--line);border-radius:15px;padding:28px}.contact-item{display:flex;gap:13px;margin:18px 0}.contact-item b{display:block}.contact-item small{color:var(--muted)}.contact-icon{width:42px;height:42px;flex:none;border-radius:12px;background:#e8f5fc;display:grid;place-items:center;color:var(--blue)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:13px}label{font-size:13px;color:#526979}input,select,textarea{width:100%;padding:12px;border:1px solid #d9e5ec;border-radius:8px;font:inherit;margin-top:5px;background:#fff}textarea{grid-column:1/-1;min-height:100px}form button{grid-column:1/-1}
+footer{background:#102e43;color:#d5e3ec;padding:30px 0}footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:13px}
+.notice{font-size:12px;color:#718493;margin-top:14px}
+@media(max-width:850px){nav{display:none;position:absolute;top:76px;right:0;left:0;background:#fff;padding:20px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.nav>.btn{display:none}.about-grid,.contact-grid{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.quick-grid{grid-template-columns:1fr}.quick-card{border-left:0;border-bottom:1px solid var(--line)}.about-note{right:10px}}
+@media(max-width:560px){.hero{min-height:540px}.hero-content{padding:65px 0}.hero p{font-size:16px}.cards{grid-template-columns:1fr}.gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:135px}.gallery-grid img:first-child{grid-column:span 2;grid-row:span 1}.gallery-grid img:nth-child(6){grid-column:span 1}.section-head h2,.about-copy h2{font-size:28px}.checklist{grid-template-columns:1fr}form{grid-template-columns:1fr}textarea,form button{grid-column:1}.emergency .phone{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="container"><span>المستشفى الدولي أكادير · أكادير 80000، المغرب</span><span>الاستقبال والطوارئ: 05 28 20 71 71</span></div></div>
+<header><div class="container nav">
+<a class="brand" href="#"><span class="logo">✚</span><span>AKDITAL<small style="display:block;font-size:10px;color:#738b9b;font-weight:500">المستشفى الدولي أكادير</small></span></a>
+<nav id="nav"><a href="#home">الرئيسية</a><a href="#about">عن المستشفى</a><a href="#services">التخصصات</a><a href="#gallery">معرض الصور</a><a href="#contact">اتصل بنا</a></nav>
+<a class="btn" href="#contact">طلب موعد</a><button class="menu" id="menu" aria-label="فتح القائمة">☰</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="container"><div class="hero-content">
+<span class="eyebrow">رعاية صحية متعددة التخصصات</span>
+<h1>رعايتكم الصحية<br>أولويتنا</h1>
+<p>مرحباً بكم في المستشفى الدولي أكادير. اكتشفوا مرافق المستشفى وخدماته الطبية ومعلومات التواصل.</p>
+<div class="hero-actions"><a class="btn orange" href="#contact">طلب موعد</a><a class="btn outline" href="#services">اكتشف التخصصات</a></div>
+</div></div></section>
+<div class="quick"><div class="container quick-grid">
+<div class="quick-card"><span class="quick-icon">☎</span><div><strong>اتصل بنا</strong><small dir="ltr">05 28 20 71 71</small></div></div>
+<div class="quick-card"><span class="quick-icon">✚</span><div><strong>الطوارئ</strong><small>24 ساعة / 24 حسب معلومات المستشفى المقدمة</small></div></div>
+<div class="quick-card"><span class="quick-icon">⌖</span><div><strong>موقعنا</strong><small>أكادير 80000، المغرب</small></div></div>
+</div></div>
+<section id="about"><div class="container about-grid">
+<div class="about-img"><img src="assets/reception.png" alt="استقبال المستشفى الدولي أكادير"><div class="about-note">المستشفى الدولي أكادير</div></div>
+<div class="about-copy"><span class="tag">من نحن</span><h2>بيئة طبية تهتم براحة المريض</h2>
+<p>يقدم هذا الموقع التعريفي معلومات أساسية عن المستشفى الدولي أكادير، ويتيح للزوار التعرف على مرافقه وبعض التخصصات والخدمات الطبية، مع الوصول السريع إلى معلومات الاتصال.</p>
+<div class="checklist"><span>خدمات متعددة التخصصات</span><span>مرافق استقبال ورعاية</span><span>معلومات اتصال واضحة</span><span>موقع في مدينة أكادير</span></div>
+<a class="btn" href="#contact">معلومات التواصل</a></div>
+</div></section>
+<section class="services" id="services"><div class="container">
+<div class="section-head"><span class="tag">الخدمات الطبية</span><h2>التخصصات والمرافق</h2><p>التخصصات التالية مستوحاة من اللوحة التعريفية الظاهرة في الصور المرسلة. يرجى تأكيد القائمة النهائية مع إدارة المستشفى قبل النشر.</p></div>
+<div class="cards">
+<div class="service"><span class="ico">✚</span><h3>الطب متعدد التخصصات</h3><p>خدمات طبية في مجموعة من المجالات والتخصصات.</p></div>
+<div class="service"><span class="ico">⚕</span><h3>الجراحة العامة</h3><p>مرفق مخصص للتدخلات الجراحية العامة.</p></div>
+<div class="service"><span class="ico">♡</span><h3>أمراض القلب والشرايين</h3><p>رعاية وتشخيص في مجال أمراض القلب والأوعية الدموية.</p></div>
+<div class="service"><span class="ico">✚</span><h3>الإنعاش والعناية المركزة</h3><p>مرافق للإنعاش القلبي الوعائي والإنعاش متعدد التخصصات.</p></div>
+<div class="service"><span class="ico">♧</span><h3>إنعاش حديثي الولادة</h3><p>مرفق مخصص لرعاية حديثي الولادة.</p></div>
+<div class="service"><span class="ico">母</span><h3>أمراض النساء والتوليد</h3><p>خدمات مرتبطة بصحة المرأة ومتابعة الحمل والولادة.</p></div>
+<div class="service"><span class="ico">⌕</span><h3>مركز الأشعة</h3><p>يشمل التصوير بالرنين المغناطيسي والسكانير وفق اللوحة المصورة.</p></div>
+<div class="service"><span class="ico">⚗</span><h3>مختبر التحاليل الطبية</h3><p>خدمات التحاليل الطبية.</p></div>
+<div class="service"><span class="ico">◎</span><h3>الأورام والعلاج الإشعاعي</h3><p>خدمات مرتبطة بعلاج الأورام والعلاج الإشعاعي.</p></div>
+<div class="service"><span class="ico">◉</span><h3>الطب النووي</h3><p>خدمة مذكورة ضمن مرافق المستشفى في اللوحة المصورة.</p></div>
+</div></div></section>
+<div class="emergency"><div class="container"><div><h2>هل تحتاج إلى التواصل مع المستشفى؟</h2><p>للاستفسار عن الخدمات أو الطوارئ، يرجى الاتصال مباشرة.</p></div><a class="phone" href="tel:+212528207171">05 28 20 71 71</a></div></div>
+<section id="gallery"><div class="container"><div class="section-head"><span class="tag">صور من المستشفى</span><h2>جولة داخل المستشفى</h2><p>صور للمبنى والاستقبال وبعض المرافق الداخلية التي زودتنا بها.</p></div>
+<div class="gallery-grid">
+<img src="assets/hospital-front-day.png" alt="واجهة المستشفى نهاراً"><img src="assets/care-unit.png" alt="مرفق رعاية"><img src="assets/pediatrics.png" alt="قسم الأطفال"><img src="assets/patient-room.png" alt="غرفة المرضى"><img src="assets/treatment-room.png" alt="قاعة علاج"><img src="assets/private-room.png" alt="غرفة إقامة"><img src="assets/hospital-front-night.png" alt="واجهة المستشفى ليلاً"><img src="assets/corridor.png" alt="ممر المستشفى">
+</div></div></section>
+<section class="contact" id="contact"><div class="container"><div class="section-head"><span class="tag">تواصل معنا</span><h2>نحن هنا لمساعدتكم</h2><p>استخدموا معلومات الاتصال التالية للوصول إلى المستشفى أو للاستفسار عن المواعيد.</p></div>
+<div class="contact-grid"><div class="contact-box">
+<div class="contact-item"><span class="contact-icon">☎</span><div><b>الهاتف</b><small dir="ltr">05 28 20 71 71</small></div></div>
+<div class="contact-item"><span class="contact-icon">⌖</span><div><b>العنوان</b><small>أكادير 80000، المغرب · الرمز المكاني CF76+RF</small></div></div>
+<div class="contact-item"><span class="contact-icon">◷</span><div><b>الطوارئ</b><small>مفتوحة على مدار الساعة حسب بيانات Google التي أرسلتموها</small></div></div>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=CF76%2BRF%2C+Agadir%2C+Morocco">افتح الموقع على الخريطة</a>
+</div>
+<div class="form-box"><h3 style="margin-top:0">طلب تواصل / موعد</h3>
+<form id="appointment"><label>الاسم الكامل<input required name="name" placeholder="اكتب اسمك"></label><label>رقم الهاتف<input required name="phone" type="tel" placeholder="رقم الهاتف"></label><label>الخدمة المطلوبة<select name="service"><option>استفسار عام</option><option>موعد طبي</option><option>معلومات عن التخصصات</option><option>استفسار آخر</option></select></label><label>الوقت المناسب<input name="date" type="date"></label><textarea name="message" placeholder="اكتب رسالتك (اختياري)"></textarea><button class="btn" type="submit">إرسال الطلب عبر واتساب</button></form>
+<p class="notice">هذا النموذج يفتح واتساب لإرسال الطلب، ولا يحجز موعداً تلقائياً. يجب تأكيد الموعد هاتفياً مع المستشفى.</p>
+</div></div></div></section>
+</main>
+<footer><div class="container"><span>© 2026 المستشفى الدولي أكادير — نموذج موقع تعريفي تجريبي.</span><span>هذا النموذج غير رسمي ولا يمثل الموقع المعتمد لمجموعة أكديطال.</span></div></footer>
+<script>
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+menu.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.getElementById('appointment').addEventListener('submit',e=>{
+ e.preventDefault();const f=new FormData(e.target);
+ const msg=`طلب تواصل من الموقع التجريبي للمستشفى الدولي أكادير%0Aالاسم: ${encodeURIComponent(f.get('name'))}%0Aالهاتف: ${encodeURIComponent(f.get('phone'))}%0Aالخدمة: ${encodeURIComponent(f.get('service'))}%0Aالتاريخ المقترح: ${encodeURIComponent(f.get('date')||'غير محدد')}%0Aالرسالة: ${encodeURIComponent(f.get('message')||'لا توجد')}`;
+ window.open('https://wa.me/212528207171?text='+msg,'_blank');
+});
+</script>
+</body></html>
